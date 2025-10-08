@@ -1,0 +1,209 @@
+[
+  {
+    "id": "1",
+    "title": "第1課 練習A",
+    "description": "Learn basic Japanese greetings and introductions",
+    "audio_url": "/audio/n5/lesson1/lesson1.mp3",
+    "level": "N5",
+    "sentences": [
+      {
+        "id": 1,
+        "audio": "/audio/n5/lesson1/sentence1.mp3",
+        "transcript": "来月のパーティーなんだけど、お祝いのスピーチをしてくれない？",
+        "hiragana": "らいげつのぱーてぃーなんだけどおいわいのすぴーちをしてくれない？",
+        "romaji": "raigetsu no pa-ti- nandakedo, oiwai no supi-chi o shitekurenai?",
+        "translation": "Chúng tôi có một bữa tiệc vào tháng tới, bạn có thể phát biểu để chúc mừng không?"
+      },
+      {
+        "id": 2,
+        "audio": "/audio/n5/lesson1/sentence2.mp3",
+        "transcript": "私、スピーチはちょっと。",
+        "hiragana": "わたし、すぴーちはちょっと。",
+        "romaji": "watashi, supi-chi wa chotto.",
+        "translation": "Tôi không giỏi phát biểu."
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "第2課 練習B",
+    "description": "Learn numbers and basic counting",
+    "audio_url": "/data/N5/lesson2.mp3",
+    "level": "N5",
+    "sentences": [
+      {
+        "id": 1,
+        "audio": "/data/N5/lesson2.mp3",
+        "transcript": "いち",
+        "hiragana": "いち",
+        "romaji": "ichi",
+        "translation": "One"
+      },
+      {
+        "id": 2,
+        "audio": "/data/N5/lesson2.mp3",
+        "transcript": "に",
+        "hiragana": "に",
+        "romaji": "ni",
+        "translation": "Two"
+      },
+      {
+        "id": 3,
+        "audio": "./N5/lesson2.mp3",
+        "transcript": "さん",
+        "hiragana": "さん",
+        "romaji": "san",
+        "translation": "Three"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "第3課 時間と日付",
+    "description": "Learn to tell time and express dates in Japanese",
+    "audio_url": "/audio/n5/lesson3/lesson3.mp3",
+    "level": "N5",
+    "sentences": [
+      {
+        "id": 1,
+        "audio": "/audio/n5/lesson3/sentence1.mp3",
+        "transcript": "今何時ですか？",
+        "hiragana": "いまなんじですか？",
+        "romaji": "ima nanji desu ka?",
+        "translation": "Bây giờ là mấy giờ?"
+      },
+      {
+        "id": 2,
+        "audio": "/audio/n5/lesson3/sentence2.mp3",
+        "transcript": "午前九時です。",
+        "hiragana": "ごぜんくじです。",
+        "romaji": "gozen kuji desu.",
+        "translation": "Là 9 giờ sáng."
+      },
+      {
+        "id": 3,
+        "audio": "/audio/n5/lesson3/sentence3.mp3",
+        "transcript": "今日は何日ですか？",
+        "hiragana": "きょうはなんにちですか？",
+        "romaji": "kyou wa nan nichi desu ka?",
+        "translation": "Hôm nay là ngày mấy?"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "第4課 家族と友達",
+    "description": "Learn vocabulary for family members and friends",
+    "audio_url": "/audio/n5/lesson4/lesson4.mp3",
+    "level": "N5",
+    "sentences": [
+      {
+        "id": 1,
+        "audio": "/audio/n5/lesson4/sentence1.mp3",
+        "transcript": "私の家族は四人です。",
+        "hiragana": "わたしのかぞくはよにんです。",
+        "romaji": "watashi no kazoku wa yonin desu.",
+        "translation": "Gia đình tôi có 4 người."
+      },
+      {
+        "id": 2,
+        "audio": "/audio/n5/lesson4/sentence2.mp3",
+        "transcript": "父と母と姉がいます。",
+        "hiragana": "ちちとははとあねがいます。",
+        "romaji": "chichi to haha to ane ga imasu.",
+        "translation": "Tôi có bố, mẹ và chị gái."
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "title": "第5課 食べ物と飲み物",
+    "description": "Learn food and drink vocabulary",
+    "audio_url": "/audio/n5/lesson5/lesson5.mp3",
+    "level": "N5",
+    "sentences": [
+      {
+        "id": 1,
+        "audio": "/audio/n5/lesson5/sentence1.mp3",
+        "transcript": "お腹が空きました。",
+        "hiragana": "おなかがすきました。",
+        "romaji": "onaka ga sukimashita.",
+        "translation": "Tôi đói bụng."
+      },
+      {
+        "id": 2,
+        "audio": "/audio/n5/lesson5/sentence2.mp3",
+        "transcript": "何か食べましょうか？",
+        "hiragana": "なにかたべましょうか？",
+        "romaji": "nanika tabemashou ka?",
+        "translation": "Chúng ta ăn gì đó nhé?"
+      },
+      {
+        "id": 3,
+        "audio": "/audio/n5/lesson5/sentence3.mp3",
+        "transcript": "ラーメンを食べたいです。",
+        "hiragana": "らーめんをたべたいです。",
+        "romaji": "ra-men o tabetai desu.",
+        "translation": "Tôi muốn ăn ramen."
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "title": "第6課 買い物",
+    "description": "Learn shopping vocabulary and expressions",
+    "audio_url": "/audio/n5/lesson6/lesson6.mp3",
+    "level": "N5",
+    "sentences": [
+      {
+        "id": 1,
+        "audio": "/audio/n5/lesson6/sentence1.mp3",
+        "transcript": "このシャツはいくらですか？",
+        "hiragana": "このしゃつはいくらですか？",
+        "romaji": "kono shatsu wa ikura desu ka?",
+        "translation": "Chiếc áo sơ mi này bao nhiêu tiền?"
+      },
+      {
+        "id": 2,
+        "audio": "/audio/n5/lesson6/sentence2.mp3",
+        "transcript": "三千円です。",
+        "hiragana": "さんぜんえんです。",
+        "romaji": "sanzen en desu.",
+        "translation": "Là 3000 yên."
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "title": "第7課 天気と季節",
+    "description": "Learn weather and season vocabulary",
+    "audio_url": "/audio/n5/lesson7/lesson7.mp3",
+    "level": "N5",
+    "sentences": [
+      {
+        "id": 1,
+        "audio": "/audio/n5/lesson7/sentence1.mp3",
+        "transcript": "今日はいい天気ですね。",
+        "hiragana": "きょうはいいてんきですね。",
+        "romaji": "kyou wa ii tenki desu ne.",
+        "translation": "Hôm nay thời tiết đẹp nhỉ."
+      },
+      {
+        "id": 2,
+        "audio": "/audio/n5/lesson7/sentence2.mp3",
+        "transcript": "春が好きです。",
+        "hiragana": "はるがすきです。",
+        "romaji": "haru ga suki desu.",
+        "translation": "Tôi thích mùa xuân."
+      },
+      {
+        "id": 3,
+        "audio": "/audio/n5/lesson7/sentence3.mp3",
+        "transcript": "雨が降っています。",
+        "hiragana": "あめがふっています。",
+        "romaji": "ame ga futte imasu.",
+        "translation": "Trời đang mưa."
+      }
+    ]
+  }
+]

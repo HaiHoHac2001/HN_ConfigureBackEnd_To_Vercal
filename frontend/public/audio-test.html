@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .audio-test { margin: 20px 0; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+        .controls { margin: 10px 0; }
+        button { margin: 5px; padding: 10px 15px; }
+        .status { margin: 10px 0; padding: 10px; border-radius: 4px; }
+        .success { background-color: #d4edda; color: #155724; }
+        .error { background-color: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+    <h1>🎵 Audio Test Page</h1>
+    
+    <div class="audio-test">
+        <h2>Test Audio File</h2>
+        <p><strong>File:</strong> /public/audio/n5/lesson1/sentence1.mp3</p>
+        
+        <div class="controls">
+            <button onclick="playAudio()">▶️ Play</button>
+            <button onclick="pauseAudio()">⏸️ Pause</button>
+            <button onclick="restartAudio()">🔄 Restart</button>
+            <button onclick="testDirectAccess()">🔗 Test Direct Access</button>
+        </div>
+        
+        <audio id="testAudio" controls>
+            <source src="/public/audio/n5/lesson1/sentence1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        
+        <div id="status" class="status"></div>
+        
+        <div id="info">
+            <h3>Debug Information:</h3>
+            <ul>
+                <li>Audio URL: <span id="audioUrl"></span></li>
+                <li>Ready State: <span id="readyState"></span></li>
+                <li>Network State: <span id="networkState"></span></li>
+                <li>Duration: <span id="duration"></span></li>
+                <li>Current Time: <span id="currentTime"></span></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        const audio = document.getElementById('testAudio');
+        const status = document.getElementById('status');
+        
+        function updateInfo() {
+            document.getElementById('audioUrl').textContent = audio.src;
+            document.getElementById('readyState').textContent = audio.readyState;
+            document.getElementById('networkState').textContent = audio.networkState;
+            document.getElementById('duration').textContent = audio.duration || 'Not loaded';
+            document.getElementById('currentTime').textContent = audio.currentTime.toFixed(2);
+        }
+        
+        function showStatus(message, type = 'success') {
+            status.textContent = message;
+            status.className = `status ${type}`;
+        }
+        
+        function playAudio() {
+            audio.play().then(() => {
+                showStatus('✅ Audio started playing successfully!');
+                updateInfo();
+            }).catch(error => {
+                showStatus(`❌ Error playing audio: ${error.message}`, 'error');
+                console.error('Play error:', error);
+            });
+        }
+        
+        function pauseAudio() {
+            audio.pause();
+            showStatus('⏸️ Audio paused');
+            updateInfo();
+        }
+        
+        function restartAudio() {
+            audio.currentTime = 0;
+            showStatus('🔄 Audio restarted');
+            updateInfo();
+        }
+        
+        function testDirectAccess() {
+            const testUrl = '/public/audio/n5/lesson1/sentence1.mp3';
+            fetch(testUrl)
+                .then(response => {
+                    if (response.ok) {
+                        showStatus(`✅ Direct access successful! Status: ${response.status}`);
+                    } else {
+                        showStatus(`❌ Direct access failed! Status: ${response.status}`, 'error');
+                    }
+                })
+                .catch(error => {
+                    showStatus(`❌ Direct access error: ${error.message}`, 'error');
+                });
+        }
+        
+        // Event listeners
+        audio.addEventListener('loadstart', () => {
+            showStatus('🔄 Audio loading started...');
+            updateInfo();
+        });
+        
+        audio.addEventListener('loadedmetadata', () => {
+            showStatus('✅ Audio metadata loaded successfully!');
+            updateInfo();
+        });
+        
+        audio.addEventListener('canplay', () => {
+            showStatus('✅ Audio can play!');
+            updateInfo();
+        });
+        
+        audio.addEventListener('error', (e) => {
+            showStatus(`❌ Audio error: ${e.message || 'Unknown error'}`, 'error');
+            console.error('Audio error:', e);
+            updateInfo();
+        });
+        
+        audio.addEventListener('play', () => {
+            showStatus('▶️ Audio is playing');
+            updateInfo();
+        });
+        
+        audio.addEventListener('pause', () => {
+            showStatus('⏸️ Audio is paused');
+            updateInfo();
+        });
+        
+        audio.addEventListener('ended', () => {
+            showStatus('🏁 Audio playback completed');
+            updateInfo();
+        });
+        
+        // Initial info update
+        updateInfo();
+        
+        // Update info every second
+        setInterval(updateInfo, 1000);
+    </script>
+</body>
+</html>
